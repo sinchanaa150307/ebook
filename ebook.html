@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hear Me Before I Fade</title>
+<style>
+    /* General Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Arial', sans-serif;
+    }
+
+    body {
+        background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?fit=crop&w=1920&q=80') no-repeat center center fixed;
+        background-size: cover;
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    /* Front Page */
+    #front-page {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        position: relative;
+    }
+
+    #front-page .speech-bubble {
+        background: rgba(0,0,0,0.7);
+        padding: 30px;
+        border-radius: 25px;
+        max-width: 500px;
+        position: relative;
+        margin-bottom: 40px;
+    }
+
+    #front-page .speech-bubble::after {
+        content: '';
+        position: absolute;
+        bottom: -20px;
+        left: 50px;
+        border-width: 20px 15px 0;
+        border-style: solid;
+        border-color: rgba(0,0,0,0.7) transparent transparent transparent;
+    }
+
+    #front-page h1 {
+        font-size: 3em;
+        margin-bottom: 15px;
+    }
+
+    #front-page p {
+        font-size: 1.2em;
+    }
+
+    #start-btn {
+        padding: 15px 30px;
+        background: #1e90ff;
+        border: none;
+        border-radius: 10px;
+        font-size: 1.2em;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    #start-btn:hover {
+        background: #63b3ed;
+    }
+
+    /* Sections for Topics */
+    section {
+        min-height: 100vh;
+        display: flex;
+        padding: 50px 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        background: rgba(0,0,0,0.6);
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .left-side {
+        flex: 1;
+        min-width: 300px;
+        padding: 20px;
+        border-right: 1px dashed rgba(255,255,255,0.5);
+        min-height: 400px;
+    }
+
+    .right-side {
+        flex: 1;
+        min-width: 300px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* Planet Circles */
+    .planet {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        font-size: 1.2em;
+        color: #fff;
+    }
+
+    .earth {
+        background: linear-gradient(145deg, #2b8c2b, #4caf50);
+    }
+
+    .mars {
+        background: linear-gradient(145deg, #c1440e, #e2733f);
+    }
+
+    .venus {
+        background: linear-gradient(145deg, #f2c94c, #f5d06c);
+    }
+
+    /* Speech Bubbles Right Side */
+    .speech {
+        background: rgba(0,0,0,0.7);
+        padding: 15px 20px;
+        border-radius: 20px;
+        position: relative;
+        max-width: 400px;
+        font-size: 1em;
+        line-height: 1.4em;
+    }
+
+    .speech::after {
+        content: '';
+        position: absolute;
+        top: 20px;
+        left: -15px;
+        border-width: 10px 15px 10px 0;
+        border-style: solid;
+        border-color: rgba(0,0,0,0.7) transparent transparent transparent;
+    }
+
+    .planet-speech {
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    /* Smooth Scroll */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px){
+        section {
+            flex-direction: column;
+        }
+        .left-side {
+            border-right: none;
+            border-bottom: 1px dashed rgba(255,255,255,0.5);
+            margin-bottom: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Front Page -->
+<div id="front-page">
+    <div class="speech-bubble">
+        <h1>Hear Me Before I Fade</h1>
+        <p>Explore deforestation, ice melting, and global warming through conversations among Earth, Mars, and Venus.</p>
+    </div>
+    <button id="start-btn" onclick="document.getElementById('deforestation').scrollIntoView({behavior:'smooth'});">Start the E-Book</button>
+</div>
+
+<!-- Deforestation Section -->
+<section id="deforestation">
+    <div class="left-side">
+        <!-- NASA data placeholder -->
+    </div>
+    <div class="right-side">
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“I can hardly breathe anymore… My forests are disappearing faster than I can grow them back.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet venus">♀️</div>
+            <div class="speech">“Still complaining, dear Earth? You’ve got all that green—why lose it?”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“My people cut them down for homes and paper. They don’t realize those trees are my lungs.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet mars">♂️</div>
+            <div class="speech">“I once had green too. Rivers, valleys, maybe even forests. I didn’t protect them… now look at me — just dust.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“I don’t want to end up like that… I wish they’d plant more than they cut.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet venus">♀️</div>
+            <div class="speech">“Maybe when they can’t breathe, they’ll finally remember your trees.”</div>
+        </div>
+    </div>
+</section>
+
+<!-- Temperature & Global Warming Section -->
+<section id="temperature">
+    <div class="left-side">
+        <!-- NASA data placeholder -->
+    </div>
+    <div class="right-side">
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“My temperatures are rising. Summers burn hotter every year. Even my coldest places are fading.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet venus">♀️</div>
+            <div class="speech">“Now you understand my pain. I used to be cooler, too… until my own gases trapped every bit of heat.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet mars">♂️</div>
+            <div class="speech">“I went the opposite way — I lost my warmth and became a frozen desert. Balance is the secret, Earth.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“I try to stay balanced, but they keep burning fuels, cutting shade, and warming me up faster than I can recover.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet venus">♀️</div>
+            <div class="speech">“Tell them before it’s too late. Once the heat takes over, you’ll never cool down again.”</div>
+        </div>
+    </div>
+</section>
+
+<!-- Ice Melting Section -->
+<section id="ice">
+    <div class="left-side">
+        <!-- NASA data placeholder -->
+    </div>
+    <div class="right-side">
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“My glaciers are crying… The ice that stood for ages is melting away.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet mars">♂️</div>
+            <div class="speech">“I had ice once too — hidden beneath my dust. When it melted, it vanished forever.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet venus">♀️</div>
+            <div class="speech">“Those melting tears will raise your seas, drown your lands, and silence your forests.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“Sometimes I wonder if my people see what they’re doing.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet mars">♂️</div>
+            <div class="speech">“They will… when the water reaches their doors.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet venus">♀️</div>
+            <div class="speech">“Don’t give up yet, Blue One. Some of them are fighting for you.”</div>
+        </div>
+        <div class="planet-speech">
+            <div class="planet earth">🌍</div>
+            <div class="speech">“Yes… the ones who plant, recycle, protect — maybe they’ll save me.”</div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
